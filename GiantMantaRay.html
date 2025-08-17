@@ -1,0 +1,26 @@
+<html>
+<head>  
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body class="body_background">
+    <Header><h1 class="addPad">The Kelp Cafe</h1><h2 class="addPad">The Owner's Story</h2></Header>
+    <div id="SideBar" class="SideBar">
+        <h3 class="addPad">The Kelp Cafe was founded by Gina the Giant Manta Ray to inform humans about the effect that they have on the ocean around them. All proceeds from the food and drinks sold at cafe go towards this essential cause.</h3>
+    </div>
+    <div id="AnimalHolder" class="addPad"> <!--space for animation and the character information-->
+        <image  class="addPad"> <img id="canvas1" src="IdleMantaRay.gif">
+        <div class="infobox addPad">
+            <h2>Get to know me!</h2>
+            <p id="InfoContainer">Click a button to get started.</p>
+        </div>
+    </div> 
+    <div id="buttonHolder" class="addPad">
+        <button id="habitatButton" onclick="DisplayHabitat()">Underwater Address</button>
+        <button id="habitatButton" onclick="DisplayDiet()">Signature Dishes</button>
+        <button id="habitatButton" onclick="DisplayFamily()">Family</button>
+        <button id="habitatButton" onclick="DisplayImpact()">Why Did I Leave?</button>
+    </div>
+    
+    <script src="GiantMantaRay.js"></script>
+</body>
+</html>
